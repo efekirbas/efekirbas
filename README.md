@@ -1,1 +1,1 @@
-
+bıktım insanlardan
